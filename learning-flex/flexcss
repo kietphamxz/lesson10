@@ -1,0 +1,31 @@
+.navbar {
+    background-color: #333; /* Sets a dark gray background color */
+    overflow: hidden; /* Clears floats if you float list items */
+    padding: 0px 0; /* Adds some spacing above and below the links */
+}
+
+.navbar ul {
+    list-style-type: none; /* Removes default bullet points */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Arranges list items horizontally */
+    justify-content: center; /* Centers the links within the navbar */
+}
+
+.navbar li a {
+    color: white; /* Sets the text color */
+    text-decoration: none; /* Removes underlines from links */
+    padding: 14px 16px; /* Makes the links clickable in a larger area */
+    display: block; /* Ensures padding and width work correctly */
+}
+
+/* Change the background color of links on hover */
+.navbar li a:hover {
+    background-color: #ddd; /* Changes background color when hovering */
+    color: black; /* Changes text color when hovering */
+}
+
+/* Add a color to the active/current link */
+.navbar li a.active {
+    background-color: #04AA6D;
+}

@@ -1,0 +1,122 @@
+html, body {
+    height: 100vh; /* Use full viewport height */
+    margin:0;
+}
+
+.page-wrapper {
+    display: flex;
+    flex-direction: column; /* Stack children vertically */
+    min-height: 100vh; /* Ensure wrapper takes full height */
+}
+
+header {
+  /* Give headers and footers a fixed height and prevent shrinking */
+    height: 250px; /* Example height */
+    flex-shrink: 0; 
+    padding: 10px;
+    background-color:rgb(53, 210, 221);
+}
+
+
+footer {
+  /* Give headers and footers a fixed height and prevent shrinking */
+    height: 250px; /* Example height */
+    flex-shrink: 0; 
+    background-color: rgb(29, 26, 26);
+    padding: 10px;
+    color: white;
+    text-align: center;
+    justify-content: space-evenly;
+    
+
+}
+
+.main-content-wrapper {
+    display: flex; /* Arrange sidebar and content horizontally */
+    overflow: auto; /* Enable scrolling for the middle section if content overflows */
+    flex-direction: row-reverse;
+    gap: 20px;
+    padding: 20px;
+}
+
+.sidebar {
+    width: px; /* Example fixed width for the sidebar */
+    flex-shrink: 0; /* Prevent sidebar from shrinking */
+    background-color: #f4f4f4;
+    padding: 10px;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    text-align: left;
+    background-color: white;
+    padding-left: 70px;
+
+  /* If the sidebar itself needs a scrollbar for its own long content: */
+  /* overflow-y: auto; */ 
+}
+
+.content { /* Allow content to take up the rest of the available horizontal space */
+    padding: 10px;
+    background-color: #fff;
+  /* If only the content area should scroll (and not the whole middle wrapper): */
+  /* overflow-y: auto; */
+    display: flex;
+    flex-direction: column;
+    padding-left: 390px;
+    justify-content: space-evenly;
+}
+
+.header-text {
+    margin-left: 400px;
+    margin-top: 50px;
+}
+
+.header-nav {
+    background-color: #ccc;
+    height: 37px;
+    margin-top: 30px;
+}
+
+ul li {
+    display: inline-block;
+    justify-content: space-evenly;
+    margin-left: 350px;
+}
+
+ul {
+  list-style-type: none; /* Removes default bullet points */
+  padding: 0; /* Removes default browser padding */
+  margin: 0; /* Removes default browser margin */
+}
+.headerfont {
+    font-size: 20px;
+}
+
+.main-one {
+    color: rgb(14, 102, 184);
+    font-size: 20px;
+}
+
+.main-two {
+    color: rgb(21, 208, 214);
+    font-size: 20px;
+}
+
+.hidden {
+    position: relative;
+    left: -10000px;
+    top: auto;
+}
+.hidden:focus {
+    left:0;
+}
+
+.sr-only {
+    position: absolute;
+    left: 10000px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow:hidden;
+
+}
