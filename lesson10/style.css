@@ -1,0 +1,209 @@
+html, body {
+    height: 100%; /* Ensures the body spans the full height of the viewport */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column; /* Stacks children (header, main-container, footer) vertically */
+    min-height: 100vh; /* Ensures the body is at least the height of the viewport */
+}
+
+header, footer {
+    /* Optional styling for visual distinction */
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    width: 100%;
+    text-align: center;
+    /* They will take their natural height */
+}
+
+.main-container {
+    display: flex;
+    flex-grow: 1; /* Allows this container to grow and take up remaining vertical space */
+    /* Optional: for spacing within the main area */
+    padding: 1rem;
+}
+
+main {
+    flex-grow: 1; /* Allows the main content to grow and take up remaining horizontal space */
+    padding: 1rem;
+    margin-left: 300px;
+}
+
+.right-sidebar {
+    /* Optional: fixed width for the sidebar */
+    width: 250px;
+    background-color: #ddd;
+    padding: 1rem;
+    margin-left: 1rem; /* Adds space between main and sidebar */
+    /* You can use flex-shrink: 0 to prevent it from shrinking below its width */
+    flex-shrink: 0; 
+}
+
+body {
+    margin: 0; /* Remove default body margin */
+    padding: 0;
+}
+
+header {
+    background-color:rgb(53, 210, 221);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none; /* Remove bullet points */
+    margin: 0;
+    padding: 0;
+    background-color: silver; /* Example nav bar color */
+    display: flex; /* Arrange list items horizontally */
+    justify-content: center;
+    gap: 70px; /* Distribute items evenly */
+    justify-content: left;
+    padding-left: 320px;
+
+}
+
+nav li a {
+    display: block; /* Make links fill the list item area */
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none; /* Remove underlines */
+    font-weight: bold;
+}
+
+nav li a:hover {
+    background-color: #ddd; /* Hover effect */
+    color: black;
+    font-weight: bold;
+}
+
+.content { /* Allow content to take up the rest of the available horizontal space */
+    padding: 10px;
+    background-color: #fff;
+  /* If only the content area should scroll (and not the whole middle wrapper): */
+  /* overflow-y: auto; */
+    display: flex;
+    flex-direction: column;
+    padding-left: 390px;
+    justify-content: space-evenly;
+}
+
+.main-one {
+    color: rgb(14, 102, 184);
+    font-size: 20px;
+}
+
+.main-two {
+    color: rgb(21, 208, 214);
+    font-size: 20px;
+}
+
+.right-sidebar {
+    width: 30%;
+    background-color: #f4f4f4;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    text-align: left;
+    background-color: white;
+    padding-left: 70px;
+}
+
+h1 {
+    font-size: 40px;
+    text-align: left;
+    margin-left: 320px;
+    color: black;
+}
+
+.header-text {
+    text-align: left;
+    margin-left: 320px;
+    color: black;
+}
+
+main {
+    background: linear-gradient(to left, purple, white);
+}
+
+.right-sidebar {
+    background: linear-gradient(to right, green, white);
+}
+
+.main-header {
+    width: 100%;
+    height: 300px;
+    background-image: url(header-kitten.webp);
+    background-color: purple;
+    background-size: cover;
+    background-position: center center;
+    display: block;
+}
+
+.main-image {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.responsive-image {
+    display: block;
+    width: 80%;
+    height: auto;
+}
+
+@media (min-width:600px) {
+    .responsive-image {
+        width: 400px;
+    }
+}
+
+@media (min-width:600px) {
+    .main-image {
+        width: 600px;
+    }
+}
+
+
+@media screen and (max-width:600px) {
+    .image-one {
+        display: block;
+        float: none;
+    }
+}
+
+@media screen and (max-width:700px) {
+    .image-one {
+        width: 500px;
+    }
+}
+
+@media print {
+    body img, .responsive-image {
+        display: none;
+    }
+}
+
+
+.header, .footer {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+.sidebar {
+    display: none;
+}
+
+@media screen and (min-width:768px) {
+    .sidebar {
+        display: block;
+    }
+}
+
